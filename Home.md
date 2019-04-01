@@ -8,7 +8,7 @@ The goal of this lab was to design an app for an Android device that would... It
 
 The materials used for this lab was a Samsung Galaxy S9 and App Inventor software.
 
-#Assembly Procedure
+# Assembly Procedure
 
 
 
@@ -16,7 +16,7 @@ The materials used for this lab was a Samsung Galaxy S9 and App Inventor softwar
 
 
 
-#Test Results
+# Test Results
 
 
 # Discussion
